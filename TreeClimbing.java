@@ -19,7 +19,7 @@ import net.minecraftforge.common.ForgeModContainer;
 
 import Reika.DragonAPI.DragonAPICore;
 import Reika.DragonAPI.DragonOptions;
-import Reika.DragonAPI.Auxiliary.Trackers.CommandableUpdateChecker;
+import Reika.DragonAPI.Auxiliary.Trackers.VersionComparisonSystem;
 import Reika.DragonAPI.Base.DragonAPIMod;
 import Reika.DragonAPI.Base.DragonAPIMod.LoadProfiler.LoadPhase;
 import Reika.DragonAPI.Instantiable.IO.ModLogger;
@@ -121,7 +121,7 @@ public class TreeClimbing extends DragonAPIMod {
 
 	@Override
 	public String getUpdateCheckURL() {
-		return CommandableUpdateChecker.reikaURL;
+		return VersionComparisonSystem.reikaURL;
 	}
 
 	@Override
